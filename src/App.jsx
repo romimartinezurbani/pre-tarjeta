@@ -39,9 +39,21 @@ export default function App() {
         <p className="price a7">
           <span>Valor de la tarjeta</span> <strong>{CONFIG.valorTarjeta}</strong>
         </p>
-        <p className="foot a8">{CONFIG.pie}</p>
+        <div className="insta a8">
+          <p>Seguinos para enterarte de todo</p>
+          <a href={CONFIG.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram de Meli y Pablo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5.2" />
+              <circle cx="12" cy="12" r="4.1" />
+              <circle cx="17.2" cy="6.8" r=".6" fill="currentColor" />
+            </svg>
+            <span>{CONFIG.instagramUser}</span>
+          </a>
+        </div>
 
-        <div className="sign a9">
+        <p className="foot a9">{CONFIG.pie}</p>
+
+        <div className="sign a10">
           <span className="with">Con amor</span>
           <p className="names script">
             <span className="n1">{CONFIG.novia}</span>

@@ -8,5 +8,7 @@ export const CONFIG = {
   grande: "¡Nos casamos!",
   reserva: "Reservate la fecha",
   valorTarjeta: "A confirmar",
+  instagram: "https://www.instagram.com/bodameliypablo",
+  instagramUser: "@bodameliypablo",
   pie: "Pronto te enviaremos la invitación oficial",
 };
