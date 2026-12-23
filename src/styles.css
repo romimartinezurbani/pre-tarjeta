@@ -58,6 +58,19 @@ body{
   text-shadow:0 2px 30px rgba(255,255,255,.18);
 }
 
+.sign{margin-top:2rem;display:flex;flex-direction:column;align-items:center}
+.sign .with{font-family:var(--serif);font-style:italic;font-size:clamp(.95rem,3.4vw,1.1rem);color:rgba(243,240,233,.7)}
+.names{
+  font-family:var(--script); font-weight:400;
+  font-size:clamp(2.6rem,12vw,3.8rem);
+  line-height:1.1; white-space:nowrap;
+  padding:.1em .2em;
+  display:flex; align-items:center; justify-content:center; gap:.18em;
+  text-shadow:0 2px 24px rgba(255,255,255,.15);
+}
+.names .n1{color:var(--cream)}
+.names .n2{color:var(--gold)}
+.names .amp{font-size:.5em;color:var(--mint)}
 .rule{width:min(220px,50vw);height:1px;margin:1.4rem 0 1.6rem;position:relative}
 .rule i{position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:scaleX(0);transform-origin:center;animation:draw 1.6s cubic-bezier(.65,0,.25,1) 1.5s forwards}
 @keyframes draw{to{transform:scaleX(1)}}
@@ -112,7 +125,7 @@ body{
 }
 
 /* entrada escalonada */
-.a1,.a2,.a4,.a5,.a6,.a7,.a8{opacity:0;animation:up 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+.a1,.a2,.a4,.a5,.a6,.a7,.a8,.a9{opacity:0;animation:up 1.2s cubic-bezier(.2,.8,.2,1) forwards}
 .a3{opacity:1}
 .a1{animation-delay:.4s}
 .a2{animation-name:pop;animation-duration:1.8s;animation-delay:.9s}
@@ -121,6 +134,7 @@ body{
 .a6{animation-delay:3.3s}
 .a7{animation-delay:3.7s}
 .a8{animation-delay:4.2s}
+.a9{animation-delay:4.8s}
 @keyframes up{from{opacity:0;transform:translate3d(0,18px,0)}to{opacity:1;transform:none}}
 @keyframes pop{
   0%{opacity:0;transform:scale(.88) translate3d(0,10px,0);filter:blur(8px)}
@@ -132,10 +146,11 @@ body{
 
 @media (max-width:360px){.price{letter-spacing:.14em;padding:.7rem 1.1rem}}
 @media (max-height:560px) and (orientation:landscape){
+  .sign{margin-top:1rem}
   .stage{padding:1rem}.big{font-size:3rem}.rule{margin:.7rem 0 .8rem}.price{margin-top:1.2rem}
 }
 
 @media (prefers-reduced-motion:reduce){
   .stage,.glow{animation:none}
-  .a1,.a2,.a4,.a5,.a6,.a7,.a8{animation-duration:.01s;animation-delay:0s}
+  .a1,.a2,.a4,.a5,.a6,.a7,.a8,.a9{animation-duration:.01s;animation-delay:0s}
 }

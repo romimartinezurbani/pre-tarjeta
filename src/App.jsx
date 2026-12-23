@@ -40,6 +40,15 @@ export default function App() {
           <span>Valor de la tarjeta</span> <strong>{CONFIG.valorTarjeta}</strong>
         </p>
         <p className="foot a8">{CONFIG.pie}</p>
+
+        <div className="sign a9">
+          <span className="with">Con amor</span>
+          <p className="names script">
+            <span className="n1">{CONFIG.novia}</span>
+            <span className="amp">&amp;</span>
+            <span className="n2">{CONFIG.novio}</span>
+          </p>
+        </div>
       </section>
     </main>
   );
