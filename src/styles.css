@@ -41,6 +41,39 @@ body{
   display:flex; flex-direction:column; align-items:center;
 }
 
+.arch{
+  position:relative;
+  width:clamp(170px,52vw,240px);
+  aspect-ratio:3/4;
+  margin-bottom:1.6rem;
+  animation:float-y 7s ease-in-out 2.4s infinite alternate;
+}
+.arch-img{
+  position:absolute;inset:0;
+  border-radius:999px 999px 14px 14px;
+  overflow:hidden;
+  clip-path:inset(100% 0 0 0 round 999px 999px 14px 14px);
+  animation:reveal 2.2s cubic-bezier(.65,0,.2,1) .3s forwards;
+  box-shadow:0 14px 40px rgba(0,0,0,.28);
+}
+.arch-img img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transform:scale(1.25);
+  filter:saturate(.9) brightness(.97);
+  animation:kenburns 14s ease-out .3s forwards;
+}
+.arch-frame{
+  position:absolute;inset:-9px;
+  border:1px solid var(--gold);
+  border-radius:999px 999px 20px 20px;
+  opacity:0;
+  animation:fade 1.6s ease 1.6s forwards;
+}
+@keyframes reveal{to{clip-path:inset(0 0 0 0 round 999px 999px 14px 14px)}}
+@keyframes kenburns{to{transform:scale(1.03)}}
+@keyframes fade{to{opacity:.7}}
+@keyframes float-y{to{transform:translate3d(0,-6px,0)}}
+
 .lead{
   font-family:var(--sans); font-weight:400;
   font-size:clamp(.78rem,2.6vw,.95rem);
@@ -158,11 +191,13 @@ body{
 
 @media (max-width:360px){.price{letter-spacing:.14em;padding:.7rem 1.1rem}}
 @media (max-height:560px) and (orientation:landscape){
+  .arch{width:90px;margin-bottom:.8rem}
   .sign{margin-top:1rem}
   .stage{padding:1rem}.big{font-size:3rem}.rule{margin:.7rem 0 .8rem}.price{margin-top:1.2rem}
 }
 
 @media (prefers-reduced-motion:reduce){
+  .arch{animation:none}.arch-img{animation-duration:.01s;animation-delay:0s}.arch-img img{animation:none;transform:none}.arch-frame{animation-duration:.01s;animation-delay:0s}
   .stage,.glow{animation:none}
   .a1,.a2,.a4,.a5,.a6,.a7,.a8,.a9,.a10{animation-duration:.01s;animation-delay:0s}
 }

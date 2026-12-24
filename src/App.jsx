@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import Fireworks from "./Fireworks.jsx";
 import { CONFIG } from "./config.js";
+import foto from "./assets/manos.jpeg";
 
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -23,6 +24,11 @@ export default function App() {
       <Fireworks />
 
       <section className="content">
+        <figure className="arch" aria-hidden="true">
+          <div className="arch-frame" />
+          <div className="arch-img"><img src={foto} alt="" width="600" height="800" /></div>
+        </figure>
+
         <p className="lead a1">{CONFIG.titulo}</p>
         <h1 className="big script a2">{CONFIG.grande}</h1>
 
