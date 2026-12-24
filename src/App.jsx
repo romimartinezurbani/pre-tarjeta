@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import Fireworks from "./Fireworks.jsx";
 import { CONFIG } from "./config.js";
-import foto from "./assets/manos.jpeg";
+import foto from "./assets/melipablo.jpeg";
 
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
